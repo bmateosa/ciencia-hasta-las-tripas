@@ -253,7 +253,10 @@
   },
   {
     "titulo": "¿Cómo se investiga la EII en España?",
-    "formato": "Reel",
+    "formato": [
+      "Reel",
+      "Artículo"
+    ],
     "temas": [
       "Investigación"
     ],
@@ -304,5 +307,91 @@
     "url": "https://www.instagram.com/reel/DbjA3azilK6/",
     "portada": "portadas/Inmunomediadas.png",
     "emoji": "🦠"
+  },
+  {
+    "titulo": "¿Qué investigo en mi día a día? Predicción y prevención de la EII.",
+    "formato": "Podcast",
+    "temas": [
+      "Investigación"
+    ],
+    "palabras_clave": [
+      "predicción",
+      "prevención",
+      "EII preclínica",
+      "investigación"
+    ],
+    "descripcion": "Una conversación sobre mi trabajo de investigación en la predicción y prevención de la enfermedad inflamatoria intestinal.",
+    "url": "https://youtu.be/slNr-GX1G9M?si=zE70jWpR9jmEnEp8",
+    "emoji": "🎙️",
+    "portada": "portadas/PrediccionPrevencion.webp"
+  },
+  {
+    "titulo": "¿Qué terapias avanzadas se usan para tratar la EII?",
+    "formato": "Reel",
+    "temas": [
+      "Tratamientos"
+    ],
+    "palabras_clave": [
+      "terapias avanzadas",
+      "biológicos",
+      "moléculas pequeñas",
+      "JAK",
+      "S1P"
+    ],
+    "descripcion": "Una introducción a las terapias avanzadas utilizadas en la EII.",
+    "url": "https://www.instagram.com/reel/DffdcnXCczv/",
+    "emoji": "💊"
+  },
+  {
+    "titulo": "Los anti-TNF",
+    "formato": "Reel",
+    "temas": [
+      "Tratamientos"
+    ],
+    "palabras_clave": [
+      "anti-TNF",
+      "infliximab",
+      "adalimumab",
+      "golimumab",
+      "biológicos"
+    ],
+    "descripcion": "Qué son los anti-TNF y cómo actúan en la EII.",
+    "url": "https://www.instagram.com/reel/Dfxkerfxe1C/",
+    "emoji": "💊"
+  },
+  {
+    "titulo": "Los anti-IL-12/23",
+    "formato": "Reel",
+    "temas": [
+      "Tratamientos"
+    ],
+    "palabras_clave": [
+      "IL-12",
+      "IL-23",
+      "interleucinas",
+      "ustekinumab",
+      "mirikizumab",
+      "risankizumab",
+      "guselkumab"
+    ],
+    "descripcion": "Una explicación de las terapias dirigidas contra IL-12 e IL-23.",
+    "url": "https://www.instagram.com/reel/DgDiAfkCTUr/",
+    "emoji": "💊"
+  },
+  {
+    "titulo": "La parte invisible de las EII",
+    "formato": "Reel",
+    "temas": [
+      "Experiencia personal"
+    ],
+    "palabras_clave": [
+      "hospital",
+      "remisión",
+      "dependencia hospitalaria",
+      "vida cotidiana"
+    ],
+    "descripcion": "La dependencia del hospital incluso cuando la enfermedad está en remisión.",
+    "url": "https://www.instagram.com/reel/DfHm_8oCgvQ/",
+    "emoji": "💜"
   }
 ]
