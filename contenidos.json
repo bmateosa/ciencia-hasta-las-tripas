@@ -323,7 +323,7 @@
     "descripcion": "Una conversación sobre mi trabajo de investigación en la predicción y prevención de la enfermedad inflamatoria intestinal.",
     "url": "https://youtu.be/slNr-GX1G9M?si=zE70jWpR9jmEnEp8",
     "emoji": "🎙️",
-    "portada": "portadas/PrediccionPrevencion.webp"
+    "portada": "portadas/IMG_1748.jpeg"
   },
   {
     "titulo": "¿Qué terapias avanzadas se usan para tratar la EII?",
@@ -336,7 +336,11 @@
       "biológicos",
       "moléculas pequeñas",
       "JAK",
-      "S1P"
+      "S1P",
+      "TNF",
+      "IL12",
+      "IL23",
+      "integrinas"
     ],
     "descripcion": "Una introducción a las terapias avanzadas utilizadas en la EII.",
     "url": "https://www.instagram.com/reel/DffdcnXCczv/",
