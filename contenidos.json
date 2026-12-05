@@ -323,7 +323,7 @@
     "descripcion": "Una conversación sobre mi trabajo de investigación en la predicción y prevención de la enfermedad inflamatoria intestinal.",
     "url": "https://youtu.be/slNr-GX1G9M?si=zE70jWpR9jmEnEp8",
     "emoji": "🎙️",
-    "portada": "portadas/IMG_1748.jpeg"
+    "portada": "portadas/IMG_1748.JPEG"
   },
   {
     "titulo": "¿Qué terapias avanzadas se usan para tratar la EII?",
@@ -345,6 +345,7 @@
     "descripcion": "Una introducción a las terapias avanzadas utilizadas en la EII.",
     "url": "https://www.instagram.com/reel/DffdcnXCczv/",
     "emoji": "💊"
+    "portada":
   },
   {
     "titulo": "Los anti-TNF",
@@ -361,7 +362,8 @@
     ],
     "descripcion": "Qué son los anti-TNF y cómo actúan en la EII.",
     "url": "https://www.instagram.com/reel/Dfxkerfxe1C/",
-    "emoji": "💊"
+    "emoji": "💊",
+    "portada": "portadas/anti-TNF.png"
   },
   {
     "titulo": "Los anti-IL-12/23",
