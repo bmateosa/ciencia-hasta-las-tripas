@@ -322,7 +322,7 @@
     ],
     "descripcion": "Una conversación sobre mi trabajo de investigación en la predicción y prevención de la enfermedad inflamatoria intestinal.",
     "url": "https://youtu.be/slNr-GX1G9M?si=zE70jWpR9jmEnEp8",
-    "portada": "portadas/IMG_1748.JPEG",
+    "portada": "portadas/IMG_1748.jpeg",
     "emoji": "🎙️"
   },
   {
@@ -340,7 +340,8 @@
       "TNF",
       "IL12",
       "IL23",
-      "integrinas"
+      "integrinas",
+      "fármacos"
     ],
     "descripcion": "Una introducción a las terapias avanzadas utilizadas en la EII.",
     "url": "https://www.instagram.com/reel/DffdcnXCczv/",
@@ -358,7 +359,9 @@
       "infliximab",
       "adalimumab",
       "golimumab",
-      "biológicos"
+      "biológicos",
+      "fármacos",
+      "anticuerpos"
     ],
     "descripcion": "Qué son los anti-TNF y cómo actúan en la EII.",
     "url": "https://www.instagram.com/reel/Dfxkerfxe1C/",
@@ -378,7 +381,9 @@
       "ustekinumab",
       "mirikizumab",
       "risankizumab",
-      "guselkumab"
+      "guselkumab",
+      "fármacos",
+      "anticuerpos"
     ],
     "descripcion": "Una explicación de las terapias dirigidas contra IL-12 e IL-23.",
     "url": "https://www.instagram.com/reel/DgDiAfkCTUr/",
