@@ -344,9 +344,8 @@
     ],
     "descripcion": "Una introducción a las terapias avanzadas utilizadas en la EII.",
     "url": "https://www.instagram.com/reel/DffdcnXCczv/",
-    "portada":
+    "portada": "portadas/",
     "emoji": "💊"
-    "portada":
   },
   {
     "titulo": "Los anti-TNF",
